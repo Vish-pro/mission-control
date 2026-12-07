@@ -21,6 +21,9 @@ declare module 'claude-code' {
       current: string
       agents: AgentRow[]
       tick: number
+      usageWindow: 'five_hour' | 'seven_day' | 'today'
+      showAllBadges: boolean
+      tools: Record<string, { id: string; what: string; type: string; start: number }>
     }
   }
 }
